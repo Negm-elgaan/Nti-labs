@@ -8,7 +8,7 @@ resource "aws_route_table" "aws_negm_route_table" {
 
   tags = {
 
-    Name = "Negm_route_table"
+    Name = "${var.env}_route_table"
   }
 }
 
@@ -21,6 +21,6 @@ resource "aws_route_table" "aws_negm_route_table_private" {
   }
 
   tags = {
-    Name = "Negm_route_table_two"
+    Name = "${var.env}_route_table_two"
   }
 }

@@ -1,5 +1,0 @@
-vpc_cidr_negm      = "10.0.0.0/16"
-private_Subnet_one = "10.0.0.0/24"
-private_Subnet_two = "10.0.2.0/24"
-public_Subnet_one  = "10.0.1.0/24"
-public_Subnet_two  = "10.0.3.0/24"

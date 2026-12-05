@@ -3,6 +3,6 @@ resource "aws_nat_gateway" "aws_Negm_Gateway" {
   subnet_id     = aws_subnet.aws_negm_public_subnet_one.id
 
   tags = {
-    Name = Negm_Nat_Gateway
+    Name = "${var.env}_Nat_Gateway"
   }
 }

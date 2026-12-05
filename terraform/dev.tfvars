@@ -1,0 +1,6 @@
+env = "dev"
+vpc_cidr_negm      = "172.16.0.0/16"
+private_Subnet_one = "172.16.0.0/24"
+private_Subnet_two = "172.16.2.0/24"
+public_Subnet_one  = "172.16.1.0/24"
+public_Subnet_two  = "172.16.3.0/24"

@@ -1,0 +1,6 @@
+env = "stage"
+vpc_cidr_negm      = "172.17.0.0/16"
+private_Subnet_one = "172.17.0.0/24"
+private_Subnet_two = "172.17.2.0/24"
+public_Subnet_one  = "172.17.1.0/24"
+public_Subnet_two  = "172.17.3.0/24"
