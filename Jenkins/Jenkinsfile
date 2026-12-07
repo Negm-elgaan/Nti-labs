@@ -1,9 +1,9 @@
 pipeline {
 	agent any
 
-	stage {
+	stages {
 		stage("Hello Negm") {
-			stage {
+			steps {
 				echo "Hello Negm"
 			}
 		}
